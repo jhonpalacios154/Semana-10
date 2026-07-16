@@ -1,0 +1,13 @@
+Flujo de automatización con n8n y Telegram:
+
+Evento:
+Se registra un nuevo reporte en la plataforma comunitaria.
+
+Acción:
+n8n procesa el evento y envía una notificación a un canal de Telegram.
+
+Mensaje enviado:
+"Nuevo reporte recibido. Revisar la plataforma para realizar seguimiento."
+
+Información que no debe enviarse por seguridad:
+No se deben enviar nombres completos, documentos de identidad, direcciones, teléfonos, contraseñas, tokens ni información personal sensible.
